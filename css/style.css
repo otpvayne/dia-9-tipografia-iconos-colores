@@ -1,0 +1,14 @@
+body {
+  font-family: 'Roboto', sans-serif;
+}
+i {
+  color: purple;
+  font-size: 24px;
+  margin-left: 10px;
+}
+p {
+  color: purple;
+  font-size: 204px;
+  margin-left: 100px;
+  font-weight: 900;
+}
